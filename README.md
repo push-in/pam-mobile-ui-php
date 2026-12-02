@@ -50,7 +50,7 @@ Issues and contributions go to [push-in/pam-native-ui](https://github.com/push-i
 
 - [Previous README (1.0.7 distribution)](docs/distribution-readme.md)
 - [PAM Native UI (current)](https://github.com/push-in/pam-native-ui)
-- [PAM Native overview](https://push-in.github.io/pam-docs/native/overview/)
+- [PAM Native overview](https://pamphp.com/native/overview/)
 - [Changelog](CHANGELOG.md)
 
 <a id="pam-ecosystem"></a>
@@ -67,6 +67,6 @@ PAM runs PHP natively on servers, desktops and phones. This repository is one pi
 | --- | --- | --- | --- |
 | the runtime and CLI | native desktop apps in PHP | native Android and iOS apps in PHP | every official package and plugin |
 
-<sub>Docs: [push-in.github.io/pam-docs](https://push-in.github.io/pam-docs/introduction/) · [Issues](https://github.com/push-in/pam-native-ui-php/issues)</sub>
+<sub>Docs: [pamphp.com](https://pamphp.com/introduction/) · [Issues](https://github.com/push-in/pam-native-ui-php/issues)</sub>
 
 <p align="center"><sub><a href="LICENSE">Apache-2.0</a>, see also <a href="LICENSING.md">LICENSING.md</a> · Made in Brazil by Pushin</sub></p>

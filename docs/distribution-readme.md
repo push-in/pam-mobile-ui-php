@@ -17,7 +17,7 @@ Compose accessible Android Views and UIKit controls with tokens, themes, respons
 ![Android](https://img.shields.io/badge/Android-API%2026%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-15%2B-000000?style=flat-square&logo=apple&logoColor=white)
 
-**[Documentation](https://push-in.github.io/pam-docs/native/overview/) · [Quick start](#quick-start) · [What you can build](#what-you-can-build) · [PAM ecosystem](https://push-in.github.io/pam-docs/ecosystem/) · [Issues](https://github.com/push-in/pam-native-ui/issues)**
+**[Documentation](https://pamphp.com/native/overview/) · [Quick start](#quick-start) · [What you can build](#what-you-can-build) · [PAM ecosystem](https://pamphp.com/ecosystem/) · [Issues](https://github.com/push-in/pam-native-ui/issues)**
 
 </div>
 
@@ -53,7 +53,7 @@ pam composer require pushinbr/pam-native-ui
 pam doctor --fix
 ```
 
-New to PAM? Follow the **[five-minute PAM Native setup](https://push-in.github.io/pam-docs/native/overview/)** once, then return here. Your application stays a normal Composer project with a committed lockfile.
+New to PAM? Follow the **[five-minute PAM Native setup](https://pamphp.com/native/overview/)** once, then return here. Your application stays a normal Composer project with a committed lockfile.
 <!-- pam:product-page:end -->
 
 PAM Native UI is a retained native Material Design 3 component library for
@@ -67,7 +67,7 @@ JavaScript runtime, CSS engine, or Vuetify metadata importer.
   runtime, renderer, navigation and platform modules.
 - [PAM Native Nitro](https://github.com/push-in/pam-native-nitro) —
   high-performance offline-first data for native applications.
-- [PAM Native documentation](https://push-in.github.io/pam-docs/native/overview/)
+- [PAM Native documentation](https://pamphp.com/native/overview/)
   — start here if you are new to native PHP applications.
 - [PAM Native UI documentation](authoring.md)
   — components, themes, accessibility and performance.
